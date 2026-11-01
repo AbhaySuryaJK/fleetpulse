@@ -2,6 +2,25 @@
 
 **Owner:** Abhay Keelara · **Timeline:** 12 weeks · **Effort:** ~5–6 hrs/week · **Budget:** $0 (free version)
 
+**Version:** v2 (in progress) · **Last updated:** Nov 1, 2026
+
+## What changed in v2
+Insights gathered in Weeks 1–2 from expert feedback and user research. This section will be finalized after the feedback poll closes and user interviews are complete.
+
+### Expert feedback: Probability & Statistics professor (Oct 26)
+- Discussed how to evaluate fault detection when faults are rare: reporting confidence intervals around precision and recall instead of single point values
+- Discussed how many simulation runs are needed to compare predictive vs. scheduled maintenance reliably
+- **Impact on plan:** Week 7 model evaluation will report precision and recall with confidence intervals; Week 10 business-case simulation will justify its number of runs
+
+### LinkedIn feedback poll (Oct 28 – Nov 4)
+- **Question:** What should FleetPulse build next? (battery life prediction, fleet health score, phone alerts for technicians, maintenance cost report)
+- **Results:** pending, poll closes Nov 4
+- **Impact on plan:** the leading option will be prioritized for the dashboard (Weeks 6 and 9)
+
+### User interviews
+- Outreach in progress; insights will be added as interviews happen
+
+
 ---
 
 ## 1. Product Requirements Document (PRD)
