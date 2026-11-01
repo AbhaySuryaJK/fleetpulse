@@ -220,6 +220,8 @@ Weeks 6–8 are deliberately light (Thanksgiving and finals season). Winter brea
 | 3 | Not enough real fault data | High | Medium | Inject faults (overheat, overload, loose mount) and generate synthetic data |
 | 4 | Cloud free-tier limits | Low | Low | Reduce sampling rate or log locally to CSV |
 | 5 | Scope creep | Medium | High | Anything not in MVP goes to a "v2" list |
+| 6 | Low response to user outreach | Medium | Medium | Use poll voters and commenters as warm leads; ask NU PM Club members and classmates; count expert feedback as research |
+| 7 | Forgetting planned tasks | Medium | Medium | Kanban board plus calendar reminders; check the board every Tuesday during status updates |
 
 ---
 
